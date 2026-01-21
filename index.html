@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Auto Download Text</title>
+</head>
+<body>
+
+<script>
+    window.onload = function () {
+        const text = "This is auto downloaded text file.\nCreated by HTML + JavaScript.";
+
+        const blob = new Blob([text], { type: "text/plain" });
+        const link = document.createElement("a");
+
+        link.href = URL.createObjectURL(blob);
+        link.download = "New Text Document.txt";
+
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    };
+</script>
+
+</body>
+</html>

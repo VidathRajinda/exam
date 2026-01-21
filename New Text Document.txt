@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>ABC University</h1>
+        <img src="https://via.placeholder.com/150" alt="University Logo">
+    </header>
+
+    <hr>
+
+    <!-- Navigation Links -->
+    <nav>
+        <a href="#">Home</a> |
+        <a href="#">About</a> |
+        <a href="#">Contact</a>
+    </nav>
+
+    <hr>
+
+    <!-- Registration Form -->
+    <h2>Student Registration Form</h2>
+
+    <form>
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br>
+
+        <label>Phone:</label><br>
+        <input type="tel" name="phone"><br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date" name="dob"><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Other
+        <br><br>
+
+        <label>Course Selection:</label><br>
+        <select name="course">
+            <option>Computer Science</option>
+            <option>Software Engineering</option>
+            <option>Information Technology</option>
+        </select>
+        <br><br>
+
+        <label>Skills:</label><br>
+        <input type="checkbox"> HTML
+        <input type="checkbox"> CSS
+        <input type="checkbox"> JavaScript
+        <br><br>
+
+        <label>Upload Profile Picture:</label><br>
+        <input type="file">
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+
+    <hr>
+
+    <!-- Table: Available Courses -->
+    <h2>Available Courses</h2>
+
+    <table border="1">
+        <tr>
+            <th>Course Name</th>
+            <th>Duration</th>
+            <th>Lecturer</th>
+        </tr>
+        <tr>
+            <td>Computer Science</td>
+            <td>4 Years</td>
+            <td>Dr. Silva</td>
+        </tr>
+        <tr>
+            <td>Software Engineering</td>
+            <td>4 Years</td>
+            <td>Ms. Perera</td>
+        </tr>
+        <tr>
+            <td>Information Technology</td>
+            <td>3 Years</td>
+            <td>Mr. Fernando</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- Registration Guidelines -->
+    <h2>Registration Guidelines</h2>
+
+    <ul>
+        <li>Fill all required fields correctly</li>
+        <li>Use a valid email address</li>
+        <li>Upload a recent profile picture</li>
+        <li>Submit the form after reviewing details</li>
+    </ul>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 ABC University. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
